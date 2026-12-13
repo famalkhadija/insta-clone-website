@@ -22,7 +22,7 @@ cd insta-clone-website
 ```bash
 cd backend
 npm install
-npm start
+node index
 ```
 
 ### 3. Install and run the frontend
