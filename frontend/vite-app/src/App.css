@@ -1,0 +1,84 @@
+.container {
+  max-width: 80%;
+  margin: 0 auto;
+}
+.flex {
+  display: flex;
+  justify-content: center;
+}
+.form {
+  padding: 30px;
+  flex-direction: column;
+  h2{
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  input {
+    padding: 5px 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid rgba(43, 107, 40, 0.432);
+    font-size: 16px;
+  }
+  input:invalid {
+    outline-color: red;
+  }
+  button {
+    width: 200px;
+    margin-top: 25px;
+    border-color: transparent;
+    padding: 9px 14px;
+    font-size: 15px;
+    color: white;
+    background-color: #1f9d55;
+    border-radius: 10px;
+    cursor: pointer;
+    &:last-child {
+      background-color: white;
+      color: #1f9d55;
+      border: 1px solid rgba(43, 107, 40, 0.432);
+    }
+    &:last-child:hover {
+      color: white;
+      background-color: #1f9d55;
+    }
+ }
+}
+  input:invalid {
+    outline-color: red;
+  }
+  input:valid {
+    outline-color: green;
+  }
+  .table-wrapper {
+  max-width: 90%;
+  margin: 0 auto;
+  overflow: auto;
+  margin-bottom: 20px;
+  button{
+    width: 70px;
+        border-color: transparent;
+      padding: 6px 9px;
+      margin-top: 7px;
+      color: white;
+      background-color: #1f9d55;
+      outline: none;
+      border-radius: 10px;
+      cursor: pointer;
+        &:hover{
+      border: 1px solid rgba(43, 107, 40, 0.432);
+      background-color: white;
+      color: #1f9d55;  }
+  }
+}
+table {
+  border-collapse: collapse;
+  border: 1px solid black;
+  width: 100%;
+}
+th,
+td {
+  border: 1px solid black;
+  padding: 12px 15px;
+  text-align: left;
+}
